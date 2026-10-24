@@ -1,6 +1,6 @@
 # 🦅 Jeonneung Baek
 ##  🌱 Education & Career
-- Assistant Research Engineer - Image Processing Development Team, Rayence [[Link]](https://www.rayence.com/), Sep. 2025 - Present
+- Assistant Research Engineer - Image Processing Development Team, Rayence [[Link]](https://www.rayence.com/), Sep. 2025 - Sep. 2026
 - M.S. - IVCL [[Link]](https://sites.google.com/view/ivcl), Department of Intelligent Mechatronics Engineering, Sejong University, Mar. 2023 - Feb. 2025
 - B.S. - School of Intelligent Mechatronics Engineering, Sejong University, Mar. 2018 - Feb. 2023
   
