@@ -1,4 +1,5 @@
 # 🦅 Jeonneung Baek
+## '🛰 [Portfolio](https://bmnptnt.github.io/bmnptnt/)
 ##  🌱 Education & Career
 - Assistant Research Engineer - Image Processing Development Team, Rayence [[Link]](https://www.rayence.com/), Sep. 2025 - Sep. 2026
 - M.S. - IVCL [[Link]](https://sites.google.com/view/ivcl), Department of Intelligent Mechatronics Engineering, Sejong University, Mar. 2023 - Feb. 2025
